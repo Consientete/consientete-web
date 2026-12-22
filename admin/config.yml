@@ -1,0 +1,78 @@
+# Panel de Centro Estético Consiéntete (Decap CMS)
+# Al publicar en su cuenta: cambiar "repo" por usuario-de-ella/nombre-del-repo
+backend:
+  name: github
+  repo: PENDIENTE/consientete-web
+  branch: main
+
+# Solo para trabajar en la computadora de Kevin (con "npx decap-server")
+local_backend:
+  url: http://localhost:4324/api/v1
+
+locale: es
+site_url: /
+logo_url: /img/logo.jpg
+
+media_folder: img/uploads
+public_folder: /img/uploads
+
+collections:
+  - name: contenido
+    label: Contenido de la página
+    editor:
+      preview: false
+    files:
+      - name: promocion
+        label: Promociones del mes
+        file: data/promocion.json
+        fields:
+          - { label: "¿Mostrar las promociones en la página?", name: activa, widget: boolean, default: true }
+          - { label: "Etiqueta (texto pequeño de arriba)", name: etiqueta, widget: string }
+          - { label: "Título de la sección", name: titulo, widget: string, hint: "Ejemplo: Regálate belleza esta Navidad" }
+          - label: Promociones
+            name: promos
+            widget: list
+            summary: "{{fields.titulo}} · {{fields.precio}}"
+            hint: "Puede agregar, quitar o cambiar el orden de las promociones"
+            fields:
+              - { label: "Nombre de la promoción", name: titulo, widget: string }
+              - { label: "Frase corta", name: subtitulo, widget: string, required: false }
+              - { label: "Precio", name: precio, widget: string, hint: "Ejemplo: $40" }
+              - { label: "Flyer de la promoción", name: imagen, widget: image }
+              - label: "Qué incluye"
+                name: incluye
+                widget: list
+                field: { label: Punto, name: punto, widget: string }
+
+      - name: tratamientos
+        label: Tratamientos y precios
+        file: data/tratamientos.json
+        fields:
+          - label: Categorías
+            name: categorias
+            widget: list
+            summary: "{{fields.nombre}}"
+            fields:
+              - { label: "Código interno (no cambiar)", name: id, widget: string }
+              - { label: "Nombre de la categoría", name: nombre, widget: string }
+              - { label: "Foto de la categoría", name: imagen, widget: image }
+              - label: Tratamientos
+                name: tratamientos
+                widget: list
+                summary: "{{fields.nombre}} · {{fields.precio}}"
+                fields:
+                  - { label: "Nombre", name: nombre, widget: string }
+                  - { label: "Subtítulo", name: subtitulo, widget: string, required: false }
+                  - { label: "Precio", name: precio, widget: string, hint: "Ejemplo: $35, Desde $15 o Previa valoración" }
+                  - { label: "Nota bajo el precio", name: nota, widget: string, required: false, hint: "Ejemplo: Paquete de 4 sesiones" }
+                  - label: "Precios por zona o paquete"
+                    name: precios
+                    widget: list
+                    required: false
+                    field: { label: Precio, name: precio, widget: string }
+                  - { label: "Duración", name: duracion, widget: string }
+                  - { label: "Frecuencia", name: frecuencia, widget: string }
+                  - label: "Protocolo (pasos)"
+                    name: protocolo
+                    widget: list
+                    field: { label: Paso, name: paso, widget: string }

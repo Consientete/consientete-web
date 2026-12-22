@@ -1,0 +1,284 @@
+{
+  "categorias": [
+    {
+      "id": "facial",
+      "nombre": "Limpieza y Cuidado Facial",
+      "imagen": "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=1200&q=75&auto=format&fit=crop",
+      "tratamientos": [
+        {
+          "nombre": "Limpieza Facial Profunda",
+          "precio": "$20",
+          "duracion": "60 - 75 min",
+          "frecuencia": "Cada 28 días (mantenimiento mensual)",
+          "protocolo": ["Tonificación", "Exfoliación", "Vaporización", "Extracción de impurezas", "Microdermoabrasión con puntas de diamante", "Alta frecuencia", "Gel descongestivo", "Mascarilla de acuerdo al tipo de piel", "Máscara LED", "Mascarilla de pantalla solar"]
+        },
+        {
+          "nombre": "Limpieza Facial para Pieles Acneicas",
+          "precio": "$25",
+          "duracion": "60 - 75 min",
+          "frecuencia": "Cada 15 a 21 días (según brote y evolución)",
+          "protocolo": ["Higienización y tonificación seborreguladora", "Exfoliación enzimática o química suave", "Vaporización / ablandamiento de comedones", "Extracción profunda y controlada de pústulas y puntos negros", "Alta frecuencia (efecto bactericida y secante)", "Principio activo antiacné / calmante", "Mascarilla secante y purificante (arcilla / carbón / azufre)", "Terapia con Máscara LED luz azul (control bacteriano)", "Pantalla solar libre de grasa (oil-free)"]
+        },
+        {
+          "nombre": "Vitaminación Facial",
+          "subtitulo": "Electroporación",
+          "precio": "$35",
+          "duracion": "50 min",
+          "frecuencia": "1 sesión cada 15 a 21 días (protocolo de 3 a 4 sesiones)",
+          "protocolo": ["Higienización y tonificación facial", "Exfoliación suave preparatoria", "Cóctel de vitaminas (vitamina C, ácido hialurónico, oligoelementos)", "Penetración profunda con electroporación", "Mascarilla hidratante y revitalizante", "Máscara LED luz roja (estimulación de colágeno)", "Pantalla solar"]
+        },
+        {
+          "nombre": "Refresh Facial",
+          "subtitulo": "Hidratación y luminosidad express",
+          "precio": "$45",
+          "duracion": "50 min",
+          "frecuencia": "Cada 15 días o antes de un evento especial (efecto buena cara inmediato)",
+          "protocolo": ["Higienización suave y tonificación equilibrante", "Exfoliación enzimática ligera o peeling ultrasónico suave", "Activos hidratantes y revitalizantes (ácido hialurónico / antioxidantes)", "Masaje facial drenante y relajante", "Mascarilla hidratante tipo velo o gel refrescante", "Terapia con Máscara LED", "Pantalla solar"]
+        },
+        {
+          "nombre": "Paquete Control Acné",
+          "subtitulo": "Limpieza Facial Profunda + Plasma Rico en Plaquetas (PRP)",
+          "precio": "$120",
+          "nota": "Paquete de 4 sesiones",
+          "duracion": "75 - 90 min",
+          "frecuencia": "1 sesión cada 21 a 30 días (3 a 4 sesiones según grado de acné y marcas)",
+          "protocolo": ["Higienización y tonificación seborreguladora", "Exfoliación enzimática o química suave", "Vaporización y ablandamiento de comedones", "Extracción profunda de impurezas, pústulas y puntos negros", "Alta frecuencia (bactericida, secante y desinflamatoria)", "Extracción y centrifugado de muestra sanguínea", "Anestesia tópica", "Plasma Rico en Plaquetas para cicatrizar, desinflamar y prevenir marcas post-acné", "Mascarilla secante, calmante y purificante", "Máscara LED luz azul / roja", "Pantalla solar oil-free"]
+        },
+        {
+          "nombre": "Hydra Lips",
+          "subtitulo": "Hidratación profunda de labios con Dermapen",
+          "precio": "$35",
+          "duracion": "40 min",
+          "frecuencia": "1 sesión cada 21 a 30 días (2 a 3 sesiones para efecto jugoso)",
+          "protocolo": ["Higienización suave de la zona labial", "Exfoliación delicada", "Anestesia tópica", "Micropunción superficial con Dermapen e infusión de ácido hialurónico no reticulado y vitaminas", "Mascarilla labial regeneradora (parche de colágeno)", "Bálsamo reparador"]
+        }
+      ]
+    },
+    {
+      "id": "rejuvenecimiento",
+      "nombre": "Rejuvenecimiento Avanzado",
+      "imagen": "https://images.unsplash.com/photo-1761819920857-7edc5e808fd3?w=1200&q=75&auto=format&fit=crop",
+      "tratamientos": [
+        {
+          "nombre": "BB Glow",
+          "subtitulo": "Efecto piel de porcelana y tono uniforme",
+          "precio": "$40",
+          "duracion": "60 min",
+          "frecuencia": "1 sesión cada 15 a 21 días (3 a 4 sesiones, efecto de 4 a 6 meses)",
+          "protocolo": ["Higienización profunda y tonificación equilibrante", "Exfoliación enzimática suave", "Sueros hidratantes y despigmentantes con Dermapen (nanopunción)", "Ampollas con pigmento mineral nutritivo acorde al tono de piel", "Mascarilla hidratante y selladora", "Terapia con Máscara LED", "Pantalla solar"]
+        },
+        {
+          "nombre": "Hollywood Peel",
+          "subtitulo": "Láser carbón activado",
+          "precio": "$35",
+          "duracion": "45 min",
+          "frecuencia": "1 sesión cada 21 a 30 días (3 a 5 sesiones)",
+          "protocolo": ["Higienización profunda del rostro", "Mascarilla de carbón activado grado médico", "Activación con láser Q-Switched (efecto porcelana y cierre de poros)", "Gel descongestivo e hidratante", "Mascarilla calmante", "Pantalla solar"]
+        },
+        {
+          "nombre": "PDRN Salmón",
+          "subtitulo": "Regeneración celular",
+          "precio": "$60",
+          "duracion": "40 min",
+          "frecuencia": "1 sesión cada 21 a 30 días (protocolo de 3 sesiones)",
+          "protocolo": ["Higienización y asepsia de la piel", "Anestesia tópica", "PDRN de salmón (polinucleótidos) con Dermapen / micropunción", "Mascarilla calmante y reparadora", "Máscara LED regeneradora", "Pantalla solar"]
+        },
+        {
+          "nombre": "Plasma Rico en Plaquetas (PRP) / Exosomas",
+          "precio": "$40",
+          "duracion": "60 min",
+          "frecuencia": "1 sesión cada 30 días (protocolo de 3 sesiones)",
+          "protocolo": ["Higienización profunda y asepsia", "Extracción y centrifugado de muestra sanguínea / preparación de exosomas", "Anestesia tópica", "Aplicación facial mediante micropunción o microinyecciones", "Mascarilla descongestiva y reparadora", "Pantalla solar"]
+        },
+        {
+          "nombre": "Exosomas con Dermapen",
+          "subtitulo": "Regeneración celular avanzada",
+          "precio": "$55",
+          "duracion": "60 min",
+          "frecuencia": "1 sesión cada 21 a 30 días (3 a 4 sesiones)",
+          "protocolo": ["Higienización profunda y asepsia", "Exfoliación suave preparatoria", "Anestesia tópica", "Micropunción con Dermapen e infusión de exosomas (factores de crecimiento y péptidos)", "Mascarilla calmante y reparadora", "Máscara LED luz roja", "Pantalla solar"]
+        },
+        {
+          "nombre": "Dermapen",
+          "subtitulo": "Micropunción / inducción de colágeno",
+          "precio": "$35",
+          "duracion": "60 min",
+          "frecuencia": "1 sesión cada 21 a 30 días (3 a 6 sesiones: cicatrices, poros o rejuvenecimiento)",
+          "protocolo": ["Higienización profunda y asepsia", "Exfoliación suave preparatoria", "Anestesia tópica", "Micropunción con Dermapen y activos específicos (ácido hialurónico, vitaminas o despigmentantes)", "Mascarilla descongestiva e hidratante", "Máscara LED reparadora", "Pantalla solar"]
+        },
+        {
+          "nombre": "Limpieza Profunda + PRP",
+          "subtitulo": "Protocolo combinado",
+          "precio": "$50",
+          "duracion": "60 - 75 min",
+          "frecuencia": "1 sesión cada 30 días (3 sesiones para máxima regeneración y luminosidad)",
+          "protocolo": ["Higienización, tonificación y exfoliación", "Vaporización y extracción profunda", "Microdermoabrasión con puntas de diamante", "Alta frecuencia", "Extracción y centrifugado de muestra sanguínea", "Anestesia tópica", "Plasma Rico en Plaquetas por micropunción o microinyecciones", "Mascarilla calmante y reparadora", "Máscara LED regeneradora"]
+        },
+        {
+          "nombre": "Limpieza Profunda + Hollywood Peel",
+          "subtitulo": "Protocolo combinado",
+          "precio": "$50",
+          "duracion": "60 - 75 min",
+          "frecuencia": "1 sesión cada 28 a 30 días (3 a 4 sesiones para unificar el tono)",
+          "protocolo": ["Higienización, tonificación y exfoliación", "Vaporización y extracción profunda", "Microdermoabrasión con puntas de diamante", "Alta frecuencia", "Mascarilla de carbón activado grado médico", "Láser Q-Switched (efecto porcelana, control de grasa, cierre de poros)", "Gel descongestivo y mascarilla calmante", "Máscara LED", "Pantalla solar"]
+        },
+        {
+          "nombre": "Limpieza Profunda + PDRN Salmón",
+          "subtitulo": "Protocolo combinado",
+          "precio": "$65",
+          "duracion": "60 - 90 min",
+          "frecuencia": "1 sesión cada 28 a 30 días (3 sesiones: regeneración, hidratación y firmeza)",
+          "protocolo": ["Higienización, tonificación y exfoliación", "Vaporización y extracción profunda", "Microdermoabrasión con puntas de diamante", "Alta frecuencia", "Anestesia tópica", "PDRN de salmón con Dermapen / micropunción", "Mascarilla calmante e hidratante", "Máscara LED regeneradora", "Pantalla solar"]
+        }
+      ]
+    },
+    {
+      "id": "corporales",
+      "nombre": "Tratamientos Corporales",
+      "imagen": "https://images.unsplash.com/photo-1761819922058-d15028ed9817?w=1200&q=75&auto=format&fit=crop",
+      "tratamientos": [
+        {
+          "nombre": "Limpieza Profunda de Espalda",
+          "precio": "$25",
+          "duracion": "60 min",
+          "frecuencia": "Cada 28 días, o cada 15 días con acné activo",
+          "protocolo": ["Higienización y tonificación de espalda", "Exfoliación corporal profunda", "Vaporización", "Extracción de impurezas, puntos negros y comedones", "Microdermoabrasión con puntas de diamante", "Alta frecuencia", "Mascarilla purificante e hidratante", "Pantalla solar"]
+        },
+        {
+          "nombre": "Desmanche Corporal",
+          "subtitulo": "Axilas, cuello, codos, entrepiernas, brazos o piernas",
+          "precio": "Desde $15",
+          "precios": ["Axilas, cuello, codos o entrepiernas: $15", "Brazos o piernas: $20", "Paquete 6 sesiones (axilas, cuello, codos o entrepiernas): $60"],
+          "duracion": "20 - 25 min",
+          "frecuencia": "1 sesión cada 15 días (4 a 6 sesiones según pigmentación)",
+          "protocolo": ["Higienización y asepsia de la zona", "Exfoliación química suave o peeling despigmentante", "Microdermoabrasión con puntas de diamante (según tolerancia)", "Activos aclarantes y antioxidantes", "Mascarilla despigmentante e hidratante", "Protector solar en zonas expuestas"]
+        },
+        {
+          "nombre": "Mesoterapia para Reducción de Peso y Medidas",
+          "precio": "$20",
+          "precios": ["Por sesión (una ampolla): $20", "Paquete 6 sesiones: $80"],
+          "duracion": "20 - 30 min",
+          "frecuencia": "1 a 2 sesiones por semana (paquetes de 6 a 10 sesiones)",
+          "protocolo": ["Valoración de medidas y zona (abdomen, cintura, espalda, brazos o piernas)", "Higienización y asepsia", "Activos lipolíticos, reductores y reafirmantes con mesoterapia", "Drenaje o masaje suave de distribución", "Recomendaciones y seguimiento"]
+        },
+        {
+          "nombre": "Reductor de Medidas en Abdomen",
+          "subtitulo": "Sesión individual",
+          "precio": "$35",
+          "duracion": "45 - 60 min",
+          "frecuencia": "Ideal como sesión de prueba o mantenimiento",
+          "protocolo": ["Toma de medidas y valoración", "Higienización y exfoliación", "Masaje reductivo modelador", "Aparatología (cavitación, radiofrecuencia, vacumterapia según necesidad)", "Mesoterapia con activos lipolíticos", "Gel frío o termoactivo reafirmante"]
+        },
+        {
+          "nombre": "Paquete Reductor de Abdomen + Mesoterapia",
+          "subtitulo": "8 sesiones",
+          "precio": "$160",
+          "nota": "Paquete de 8 sesiones",
+          "duracion": "45 - 60 min",
+          "frecuencia": "2 sesiones por semana durante 1 mes",
+          "protocolo": ["Toma de medidas inicial, control de progreso y final", "Masaje reductivo", "Aparatología reductora y reafirmante", "Mesoterapia con activos lipolíticos", "Gel reafirmante post-sesión"]
+        }
+      ]
+    },
+    {
+      "id": "medicina",
+      "nombre": "Medicina Estética",
+      "imagen": "https://images.unsplash.com/photo-1761819922656-d1b77eef49c0?w=1200&q=75&auto=format&fit=crop",
+      "tratamientos": [
+        {
+          "nombre": "Tratamiento para Líneas de Expresión",
+          "precio": "Desde $198",
+          "nota": "Previa valoración",
+          "duracion": "30 min",
+          "frecuencia": "1 sesión cada 4 a 6 meses",
+          "protocolo": ["Valoración médica facial y marcación muscular", "Higienización y asepsia", "Anestesia tópica", "Microaplicaciones en frente, entrecejo y contorno de ojos", "Indicaciones post-procedimiento y control a los 14 días"]
+        },
+        {
+          "nombre": "Hilos Tensores / Bioestimuladores",
+          "precio": "Previa valoración",
+          "duracion": "45 min",
+          "frecuencia": "1 sesión anual o según valoración médica",
+          "protocolo": ["Valoración médica del grado de flacidez y diseño de vectores", "Higienización, asepsia y anestesia", "Colocación de hilos tensores / bioestimuladores de colágeno", "Cuidados posteriores y control de evolución"]
+        },
+        {
+          "nombre": "Escleroterapia",
+          "subtitulo": "Eliminación de arañitas vasculares",
+          "precio": "Previa valoración",
+          "duracion": "30 - 45 min",
+          "frecuencia": "1 sesión cada 21 a 30 días (2 a 4 sesiones)",
+          "protocolo": ["Valoración vascular y mapeo de arañitas", "Higienización y asepsia estricta", "Microinyecciones con solución esclerosante aprobada", "Compresión local y vendaje o media de compresión", "Indicaciones post-sesión"]
+        }
+      ]
+    },
+    {
+      "id": "pestanas",
+      "nombre": "Pestañas",
+      "imagen": "https://images.unsplash.com/photo-1778517436057-4ed5f9fe95bd?w=1200&q=75&auto=format&fit=crop",
+      "tratamientos": [
+        {
+          "nombre": "Lifting de Pestañas",
+          "precio": "$25",
+          "duracion": "45 min",
+          "frecuencia": "Cada 6 a 8 semanas",
+          "protocolo": ["Limpieza y desengrasado de pestañas", "Molde según el largo deseado", "Loción lifting, fijador y nutrición con keratina", "Tinte de pestañas (opcional) e hidratación final"]
+        }
+      ]
+    },
+    {
+      "id": "depilacion",
+      "nombre": "Depilación con Cera",
+      "imagen": "https://images.unsplash.com/photo-1788014085353-23ecfcc1b670?w=1200&q=75&auto=format&fit=crop",
+      "tratamientos": [
+        {
+          "nombre": "Cejas",
+          "precio": "$10",
+          "duracion": "20 min",
+          "frecuencia": "Cada 3 a 4 semanas",
+          "protocolo": ["Higienización", "Diseño y perfilado según tu rostro", "Cera suave especial para rostro", "Gel calmante e hidratante"]
+        },
+        {
+          "nombre": "Bozo (bigote)",
+          "precio": "$10",
+          "duracion": "20 min",
+          "frecuencia": "Cada 3 a 4 semanas",
+          "protocolo": ["Limpieza y preparación de la piel", "Cera suave de baja fusión", "Retiro delicado del vello", "Gel calmante y descongestivo"]
+        },
+        {
+          "nombre": "Media Pierna",
+          "precio": "$20",
+          "duracion": "30 min",
+          "frecuencia": "Cada 4 semanas",
+          "protocolo": ["Higienización de la piel", "Cera tibia de alta adherencia", "Retiro uniforme del vello", "Aceite hidratante y loción calmante"]
+        },
+        {
+          "nombre": "Piernas Completas",
+          "precio": "$20",
+          "duracion": "45 - 60 min",
+          "frecuencia": "Cada 4 semanas",
+          "protocolo": ["Higienización de toda la zona", "Cera tibia de alta adherencia", "Retiro del vello desde la raíz", "Aceite hidratante y loción calmante"]
+        },
+        {
+          "nombre": "Área del Bikini",
+          "precio": "$20",
+          "duracion": "30 min",
+          "frecuencia": "Cada 4 semanas",
+          "protocolo": ["Higienización y asepsia delicada", "Cera elástica de baja fusión para piel sensible", "Retiro cuidadoso del vello", "Gel calmante y regenerador"]
+        }
+      ]
+    },
+    {
+      "id": "capilar",
+      "nombre": "Tratamientos Capilares",
+      "imagen": "https://images.unsplash.com/photo-1787771366974-10fd5cf0186c?w=1200&q=75&auto=format&fit=crop",
+      "tratamientos": [
+        {
+          "nombre": "Plasma Rico en Plaquetas (PRP) Capilar",
+          "precio": "$45",
+          "duracion": "30 min",
+          "frecuencia": "1 sesión cada 21 a 30 días (3 a 6 sesiones según grado de caída)",
+          "protocolo": ["Valoración del cuero cabelludo y folículo", "Extracción y centrifugado de muestra sanguínea", "Higienización y asepsia del cuero cabelludo", "PRP con microinyecciones o micropunción + sérum de crecimiento", "Alta frecuencia capilar o Máscara LED luz roja"]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "activa": true,
+  "etiqueta": "Promociones del mes",
+  "titulo": "Regálate belleza esta Navidad",
+  "promos": [
+    {
+      "titulo": "Glass Skin Facial",
+      "subtitulo": "Piel de cristal: luminosa, hidratada y radiante",
+      "precio": "$40",
+      "imagen": "/img/promos/glass-skin.jpg",
+      "incluye": ["Limpieza facial", "Exfoliación suave según tu tipo de piel", "Sérum de ácido hialurónico", "Mascarilla hidratante", "Crema con ceramidas", "Protector solar"]
+    },
+    {
+      "titulo": "Refresh Facial",
+      "subtitulo": "Renueva tu piel, recupera tu luz",
+      "precio": "$45",
+      "imagen": "/img/promos/refresh-facial.jpg",
+      "incluye": ["Limpieza facial profunda", "Hidratación", "Mesoterapia o Dermapen con ácido hialurónico"]
+    },
+    {
+      "titulo": "Limpieza Facial Profunda",
+      "subtitulo": "$20 una persona · Dos por $35",
+      "precio": "$20",
+      "imagen": "/img/promos/limpieza-profunda.jpg",
+      "incluye": ["Limpieza profunda", "Piel más fresca y luminosa", "Previene imperfecciones"]
+    },
+    {
+      "titulo": "Combo Facial Navidad",
+      "subtitulo": "Tres tratamientos en un solo combo",
+      "precio": "$65",
+      "imagen": "/img/promos/combo-navidad.jpg",
+      "incluye": ["1 limpieza facial", "1 sesión de exosoma", "1 sesión de ADN plasma de salmón"]
+    },
+    {
+      "titulo": "Limpieza Facial + Hollywood Peeling",
+      "subtitulo": "Con mascarilla de carbón",
+      "precio": "$35",
+      "imagen": "/img/promos/limpieza-hollywood.jpg",
+      "incluye": ["Limpieza profunda", "Renovación celular", "Piel más luminosa, suave y uniforme", "Control de impurezas y exceso de grasa"]
+    },
+    {
+      "titulo": "Plasma Rico en Plaquetas",
+      "subtitulo": "Regenera · Rejuvenece · Embellece",
+      "precio": "$30",
+      "imagen": "/img/promos/plasma.jpg",
+      "incluye": ["Mejora la textura de tu piel", "Estimula el colágeno", "Aporta luminosidad", "Opcional: limpieza facial profunda adicional por $15"]
+    }
+  ]
+}
