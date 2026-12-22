@@ -2,7 +2,7 @@
 # Al publicar en su cuenta: cambiar "repo" por usuario-de-ella/nombre-del-repo
 backend:
   name: github
-  repo: PENDIENTE/consientete-web
+  repo: Consientete
   branch: main
 
 # Solo para trabajar en la computadora de Kevin (con "npx decap-server")
