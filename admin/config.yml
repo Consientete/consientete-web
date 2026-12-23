@@ -4,6 +4,7 @@ backend:
   name: github
   repo: Consientete/consientete-web
   branch: main
+  site_domain: kevin-paginas-web.netlify.app
 
 # Solo para trabajar en la computadora de Kevin (con "npx decap-server")
 local_backend:
